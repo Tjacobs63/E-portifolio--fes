@@ -13,9 +13,12 @@ function contact(event){
 //)//.then (() => {
     //console.log('this worked1')
 //})
-
+const loading = document.querySelector('.modal__overlay--loading');
+const success = document.querySelector('.modal__overlay--success');
+loading.classlist += " modal__overlay--visible"
 setTimeout(() => {
+    loading.classlist.remove("modal__overlay--visible");
     console.log('it worked1')
-}, 500);
+}, 1000);
 
 }

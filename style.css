@@ -385,6 +385,7 @@ transform: scale(1);
     display: flex;
     align-items:center;
     justify-content: center; 
+    visibility: hidden
 }
  .modal__overlay--loading {
     background-color: #242424;
@@ -399,9 +400,15 @@ transform: scale(1);
    text-align: center;
    padding: 28px;
  }
+
+ .modal__overlay--visible{
+    z-index: 1;
+ }
+
 .fa-spinner {
 animation: spinner 750ms infinite linear;
 }
+
 @keyframes spinner {
     0%
      {
@@ -537,12 +544,11 @@ footer {
   
 
 }
+
 .footer__social--link,
 .footer__copyright{
    color: white;
    padding: 8px;
    margin-left: 16px;
   
-   
-
-}
+ }
