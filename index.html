@@ -7,6 +7,17 @@
     <link rel="stylesheet" href="style.css">
    <script src="https://kit.fontawesome.com/c7022d8f00.js" crossorigin="anonymous"></script>
 
+   <script src="index.js"></script>
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "user_tXyCG7kHP983eVPCJ",
+      });
+   })();
+</script>
 </head>
 
 <body>
@@ -58,6 +69,7 @@
             <a href="https://1drv.ms/w/c/97a2360e7fb0a0bb/IQCPaIpwDqyMTa-a-d0AReD4AS8LdAG6XYhXoXOD0ZmBvqw?e=hue5IE" target="_blank" class="social__link click"><i class="fa-regular fa-file-pdf"></i></a>
         </div>
         </div>
+
         </header>
         <button class="mail__btn click"><i class="fa-regular fa-envelope"></i>
   </button>
@@ -104,7 +116,7 @@
         <br>
         <h4 class="modal__sub-title.modal__subtitle--contact">I am currently open to new opportunities to expand my experience and knowledge.I would love to hear from you</h4>
 <br>
-  <form id="contact__form" action="">
+  <form id="contact__form" onsubmit="contact(event)">
     <div class="form__item">
         <label class="form__item--label">name</label>
        
