@@ -1,18 +1,19 @@
 //template_bejvr5j
 //service_fgfg2i1
-//tXyCG7kHP983eVPCJ public kdy
+//tXyCG7kHP983eVPCJ public key
 
-function contact(event){
+function contact(event) {
     event.preventDefault();
     const loading = document.querySelector('.modal__overlay--loading');
 const success = document.querySelector('.modal__overlay--success');
 loading.classList += " modal__overlay--visible";
+
 emailjs
 .sendForm(
     'service_fgfg2i1',
  'template_bejvr5j',
  event.target,
- 'tXyCG7kHP983eVPCJ'
+ '25hgoM8S1bEcu9j90'
 
 ).then (() => {
     
@@ -27,8 +28,6 @@ alert(
 })
 
 
-setTimeout(() => {
-    
-}, 1000);
+
 
 }

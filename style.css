@@ -347,7 +347,7 @@ transform: scale(1);
 
 .modal__para {
   margin: 12px;
-  line-height: 175;
+  line-height: 1.75;
 }
 
 .form__item {
@@ -385,7 +385,8 @@ transform: scale(1);
     display: flex;
     align-items:center;
     justify-content: center; 
-    visibility: hidden
+    visibility: hidden;
+   
 }
  .modal__overlay--loading {
     background-color: #242424;
