@@ -4,21 +4,31 @@
 
 function contact(event){
     event.preventDefault();
-//emailjs
-//.sendForm(
-    //'service_fgfg2i1',
- //'template_bejvr5j',
- //event.target,
- //'user_tXyCG7kHP983eVPCJ'
-//)//.then (() => {
-    //console.log('this worked1')
-//})
-const loading = document.querySelector('.modal__overlay--loading');
+    const loading = document.querySelector('.modal__overlay--loading');
 const success = document.querySelector('.modal__overlay--success');
-loading.classlist += " modal__overlay--visible"
+loading.classList += " modal__overlay--visible";
+emailjs
+.sendForm(
+    'service_fgfg2i1',
+ 'template_bejvr5j',
+ event.target,
+ 'user_tXyCG7kHP983eVPCJ'
+
+).then (() => {
+    
+    loading.classList.remove(".modal__overlay--visible");
+    success.classList += " modal__overlay--visible";
+   
+}).catch(() => {
+loading.classList.remove("modal__overlay--visible");
+alert(
+    "The email service is temporarily unavailable. Please contact me directly at tammyjacobs63@gmail.com"
+);
+})
+
+
 setTimeout(() => {
-    loading.classlist.remove("modal__overlay--visible");
-    console.log('it worked1')
+    
 }, 1000);
 
 }
