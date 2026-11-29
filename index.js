@@ -1,6 +1,7 @@
 //template_bejvr5j
 //service_fgfg2i1
-//tXyCG7kHP983eVPCJ public key
+//25hgoM8S1bEcu9j90 public key
+
 
 function contact(event) {
     event.preventDefault();
@@ -22,12 +23,18 @@ emailjs
    
 }).catch(() => {
 loading.classList.remove("modal__overlay--visible");
+
 alert(
     "The email service is temporarily unavailable. Please contact me directly at tammyjacobs63@gmail.com"
 );
 })
 
-
-
-
 }
+let isModalOpen = false;
+function toggleModal(){
+    if(isModalOpen) {
+        return document.body.classList.remove("modal--open");
+    ismodalOpen = !isModalOpen;
+    //toggle modal+= " modal--open";
+    document.body.classList += " modal--open";
+}}
