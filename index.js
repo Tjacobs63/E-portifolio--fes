@@ -1,6 +1,6 @@
 //template_bejvr5j
 //service_fgfg2i1
-//user.tXyCG7kHP983eVPCJ
+//tXyCG7kHP983eVPCJ public kdy
 
 function contact(event){
     event.preventDefault();
@@ -12,7 +12,7 @@ emailjs
     'service_fgfg2i1',
  'template_bejvr5j',
  event.target,
- 'user_tXyCG7kHP983eVPCJ'
+ 'tXyCG7kHP983eVPCJ'
 
 ).then (() => {
     
