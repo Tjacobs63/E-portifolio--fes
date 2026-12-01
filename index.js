@@ -32,9 +32,10 @@ alert(
 }
 let isModalOpen = false;
 function toggleModal(){
-    if(isModalOpen) {
+    isModalOpen = !isModalOpen;
+    if(isModalOen){
         return document.body.classList.remove("modal--open");
-    ismodalOpen = !isModalOpen;
-    //toggle modal+= " modal--open";
-    document.body.classList += " modal--open";
-}}
+        //toggle modal
+        document.body.classList += " modal--open";
+    }
+}
