@@ -1,5 +1,5 @@
-//template_bejvr5j
 //service_fgfg2i1
+//template_berjv5j
 //25hgoM8S1bEcu9j90 public key
 
 
@@ -12,7 +12,7 @@ loading.classList += " modal__overlay--visible";
 emailjs
 .sendForm(
     `service_fgfg2i1`,
- `template_bejvr5j`,
+ `template_berjv5j`,
  event.target,
  `25hgoM8S1bEcu9j90`
 
@@ -20,7 +20,7 @@ emailjs
     loading.classList.remove("modal__overlay--visible");
     success.classList += " modal__overlay--visible";
    
-}).catch(() => {
+}).catch((error) => {
   console.error(error);
 
 loading.classList.remove("modal__overlay--visible");
