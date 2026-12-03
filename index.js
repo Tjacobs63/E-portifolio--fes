@@ -11,13 +11,12 @@ loading.classList += " modal__overlay--visible";
 
 emailjs
 .sendForm(
-    'service_fgfg2i1',
- 'template_bejvr5j',
+    `service_fgfg2i1`,
+ `template_bejvr5j`,
  event.target,
- '25hgoM8S1bEcu9j90'
+ `25hgoM8S1bEcu9j90`
 
 ).then (() => {
-    
     loading.classList.remove("modal__overlay--visible");
     success.classList += " modal__overlay--visible";
    
