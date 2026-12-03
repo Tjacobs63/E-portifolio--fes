@@ -18,7 +18,7 @@ emailjs
 
 ).then (() => {
     
-    loading.classList.remove(".modal__overlay--visible");
+    loading.classList.remove("modal__overlay--visible");
     success.classList += " modal__overlay--visible";
    
 }).catch(() => {
@@ -32,10 +32,12 @@ alert(
 }
 let isModalOpen = false;
 function toggleModal(){
-    isModalOpen = !isModalOpen;
-    if(isModalOen){
+  
+    if(isModalOpen){
+        isModalOpen = false;
         return document.body.classList.remove("modal--open");
-        //toggle modal
+         }
+    isModalOpen = true;
         document.body.classList += " modal--open";
-    }
+    
 }
