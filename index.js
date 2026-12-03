@@ -21,7 +21,8 @@ emailjs
     success.classList += " modal__overlay--visible";
    
 }).catch(() => {
-  
+  console.error(error);
+
 loading.classList.remove("modal__overlay--visible");
 
 alert(
