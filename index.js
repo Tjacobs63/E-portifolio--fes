@@ -2,6 +2,18 @@
 //template_berjv5j
 //25hgoM8S1bEcu9j90 public key
 
+let isModalOpen = false;
+let contrastToggle = false;
+
+function toggleContrast(){
+    contrastToggle = !contrastToggle;
+    if (contrastToggle) {
+document.body.classList +=" dark-theme"
+}
+else{
+    document.body.classList.remove("dark-theme")
+}
+}
 
 function contact(event) {
     event.preventDefault();
@@ -31,7 +43,7 @@ alert(
 })
 
 }
-let isModalOpen = false;
+
 function toggleModal(){
   
     if(isModalOpen){

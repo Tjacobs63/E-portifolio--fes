@@ -142,6 +142,20 @@ nav,
     transition: all 400ms;
 }
 
+.dark-theme .title,
+.dark-theme .section__title,
+.dark-theme .section__sub-title,
+.dark-theme .nav__link--anchor,
+.dark-theme .fa-solid fa-circle-half-stroke,
+.dark-theme.header__para
+ { color: white;
+
+}
+
+/*
+LANDING PAGE
+*/
+
 
 #landing-page {
     min-height: 100vh;
@@ -437,6 +451,7 @@ transform: scale(1);
  .modal__overlay--visible{
     z-index: 1;
     display: flex;
+    visibility: visible;
  }
 
 .fa-spinner {
