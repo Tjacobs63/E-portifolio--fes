@@ -169,7 +169,7 @@ nav,
 .dark-theme .link__hover-effect--black:after {
     background-color: white;
 }
-.darkk-theme .link__hover-effect--white:after {
+.dark-theme .link__hover-effect--white:after {
     background-color: #242424;
 }
 
@@ -231,9 +231,11 @@ LANDING PAGE
      border: none;
      background-color: #242424;
      color: white;
-     position: absolute;
+     position: fixed;
      bottom: 32px;
      right: 40px;
+     z-index: 100;
+     box-shadow: 0, 12px 30px 0 rgb(0, 0,0,0.28);
 }
 
 .scroll {
@@ -593,6 +595,7 @@ FOOTER
 */
 
 footer {
+    position: relative;
     background-color: #242424;
     display: flex;
     padding: 6% 0;
@@ -616,6 +619,7 @@ footer {
     display: flex;
     justify-content: space--around;
     margin: 20px 0;
+    
   
 
 }
@@ -624,8 +628,8 @@ footer {
 .footer__copyright{
    color: white;
    padding: 8px;
-   margin-left: 16px;
-  
+   margin-left: 44px;
+  text-align: center;
  }
 
  /* 
@@ -675,3 +679,64 @@ footer {
     top: 80vh;
     left: 80vw;
  }
+
+/* 
+
+MEDIA QUERIES 
+
+*/
+/* small phones, tablets, large smart phones */
+
+@media (max-width: 768px){
+.title{
+    font-size: 80px;
+}
+.header___para {
+    font-size: 20px;
+}
+.modal{
+    top: 0;
+    left:0;
+    transform: none;
+    width: 100%;
+    height: auto;
+    flex-direction: column-reverse;
+    border-radius: 0;
+}
+.modal__half {
+    width: 100%;
+    
+}
+}
+
+/* small phones */
+@media (max-width: 480px){
+    .title{
+        font-size: 52px;
+    }
+    .header__para {
+        font-size: 18px;
+    }
+    .nav_link:first-child{
+        display: none;
+    }
+    .project__description---para {
+display: none;
+
+    }
+
+    .project__description {
+        left: 0;
+        padding: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .project__descriptio--sub-title{
+        margin-bottom: 8px;
+    } 
+    .modal__half {
+        padding: 40px;
+    }
+
+}
