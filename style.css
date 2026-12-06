@@ -632,6 +632,10 @@ footer {
   text-align: center;
  }
 
+ .footer__copyright {
+    margin-right: 36px;
+ }
+
  /* 
 
  SHAPES
