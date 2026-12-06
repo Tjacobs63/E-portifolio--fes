@@ -6,6 +6,9 @@
     box-sizing: border-box;
     font-family: "roboto", sans-serif;
 }
+html {
+    scroll-behavior: smooth;
+}
 
 
 li {
@@ -725,7 +728,7 @@ MEDIA QUERIES
         display: none;
     }
     .project__description---para {
-display: none;
+        display: none;
 
     }
 
@@ -736,7 +739,7 @@ display: none;
         text-align: center;
     }
 
-    .project__descriptio--sub-title{
+    .project__description--sub-title{
         margin-bottom: 8px;
     } 
     .modal__half {
